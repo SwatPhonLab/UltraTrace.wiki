@@ -1,4 +1,4 @@
-== Installing for Development ==
+## Installing for Development
 1. Make sure you have an ssh key set up:
    1. `ls ~/.ssh/id_rsa.pub`
    2. If there's a file there, go to step 2.
