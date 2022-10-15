@@ -14,3 +14,6 @@
 2. **Clone the repository**
    1. `cd` into the directory you want to work on UltraTrace in (e.g., Documents or Desktop)
    2. Clone the repo: `git clone git@github.com:SwatPhonLab/UltraTrace.git`
+3. Change into the UltraTrace directory and **run UltraTrace!**
+   - `cd ultratrace`
+   - `python3 -m ultratrace`
